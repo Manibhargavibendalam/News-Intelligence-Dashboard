@@ -235,9 +235,9 @@ curl -X POST http://localhost:8000/api/news/search \
 
 ## Author
 
-**Jnapika Pilli**
+**Mani Bhargavi Bendalam**
 B.Tech Computer Science — RGUKT
-[GitHub](https://github.com/JnapikaPilli) | [LinkedIn](https://linkedin.com/in/jnapikapilli) | [LeetCode](https://leetcode.com/u/Yl4LMJHtZJ/)
+[GitHub](https://github.com/Manibhargavibendalam) | [LinkedIn](https://linkedin.com/in/mani-bhargavi-bendalam-b49125230).
 
 ---
 
